@@ -1,0 +1,28 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+
+# secrets
+.env
+
+# cached market data (re-fetched on first run; never committed)
+
+data/**/*.parquet
+
+data/**/*.csv
+data/**/*.json
+data/bronze/
+data/silver/
+data/gold/
+data/34_pipeline/
+
+# jupyter
+.ipynb_checkpoints/
+
+# committed on purpose: assets/*.png (so charts render in the README without running),
+# and the executed notebooks/*.ipynb (so GitHub shows the output inline).
+
+# local theory library — not for GitHub
+docs/
+BUILD-RESUME.md

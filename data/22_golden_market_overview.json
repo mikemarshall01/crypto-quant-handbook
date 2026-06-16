@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "note": "Golden (blessed) reference output for the market_overview section. Reviewed once against data/22_verdict_fixture.parquet. Only changed when the intent to change is explicit and reviewed.",
+    "blessed": "2026-06-13",
+    "prompt_version": "1.1",
+    "section": "market_overview"
+  },
+  "note": {
+    "section": "market_overview",
+    "as_of": "2026-06-12",
+    "headline": "BTC consolidates near 63,500 as 30-day returns turn negative and ETF flows see a 7-day net outflow.",
+    "body": "The market is in a consolidation regime. BTC last traded at 63,499.98 USDT, with a 30-day return of -3.2% (22nd percentile of the trailing 90-day window, indicating underperformance relative to recent history). Realised volatility over 30 days stands at 42.1% annualised, above the median at the 71st percentile. ETH has underperformed with a 30-day return of -8.1% (18th percentile). BTC dominance is elevated at 54.3% (76th percentile), consistent with rotation out of alts in risk-off episodes.",
+    "key_signals": [
+      "BTC 30d return -3.2% (22nd pct, below median)",
+      "ETH 30d return -8.1% (18th pct, underperforming BTC)",
+      "Vol 42.1% annualised (71st pct, elevated)"
+    ],
+    "data_source": "verdict_table"
+  }
+}

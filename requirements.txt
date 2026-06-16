@@ -1,0 +1,49 @@
+# The Crypto-Quant and ML Course -- dependencies for the full handbook (modules 00 to 36).
+# Everything here is free and keyless; the only optional key is ANTHROPIC_API_KEY for the LLM
+# modules (they fall back to committed fixtures without it). Floors are set to versions the
+# course was executed against; newer patch releases are fine.
+
+# --- core numerics + data ---
+pandas>=2.2,<3        # cap below 3.0: it removed the 'Y' resample offset and made .values read-only (Copy-on-Write)
+numpy>=1.26
+scipy>=1.11
+pyarrow>=15
+
+# --- plotting ---
+matplotlib>=3.8
+
+# --- statistics / econometrics ---
+statsmodels>=0.14
+arch>=7.0          # GARCH / DCC-GARCH (modules 25, 35)
+
+# --- machine learning ---
+scikit-learn>=1.4
+hmmlearn>=0.3      # hidden Markov / regime detection (module 15)
+networkx>=3.2      # graphs / community detection (modules 13, 16)
+tsfresh>=0.20      # automated feature extraction (module 27)
+gplearn>=0.4       # genetic-programming features (module 27)
+torch>=2.2         # MLP / LSTM / TCN / Transformer (module 31)
+
+# --- Bayesian ---
+pymc>=5.16         # pulls pytensor; hierarchical models (modules 17, 18, 30)
+arviz>=0.18        # posterior diagnostics
+
+# --- signal processing ---
+PyWavelets>=1.6    # wavelets / multi-resolution (module 26)
+
+# --- data sources ---
+requests>=2.31
+yfinance>=0.2.40           # equities
+pandas-datareader>=0.10    # FRED macro
+web3>=6.15                 # on-chain RPC (modules 08, 16)
+eth-abi>=5.0               # ABI / event decoding (modules 08, 16)
+
+# --- LLM modules (optional key; cached fixtures otherwise) ---
+anthropic>=0.40    # module 22 (AI research layer)
+jsonschema>=4.21   # structured-output validation
+
+# --- notebook tooling ---
+jupyterlab>=4.0
+jupytext>=1.16
+nbconvert>=7.16
+ipykernel>=6.29

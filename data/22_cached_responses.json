@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "note": "ILLUSTRATIVE CACHED EXAMPLE. Hand-built fixture in the exact shape a live claude-sonnet-4-5 response returns for data/22_prompt_registry.json (v1.1) against data/22_verdict_fixture.parquet. Exists so the notebook runs without an API key. NOT live model output.",
+    "prompt_version": "1.1",
+    "model": "claude-sonnet-4-5",
+    "input": "data/22_verdict_fixture.parquet (as_of 2026-06-12)",
+    "created": "2026-06-13"
+  },
+  "market_overview": {
+    "raw_text": "{\"section\": \"market_overview\", \"as_of\": \"2026-06-12\", \"headline\": \"BTC consolidates near 63,500 as 30-day returns turn negative and ETF flows see a 7-day net outflow.\", \"body\": \"The market is in a consolidation regime. BTC last traded at 63,499.98 USDT, with a 30-day return of -3.2% (22nd percentile of the trailing 90-day window, indicating underperformance relative to recent history). Realised volatility over 30 days stands at 42.1% annualised, above the median at the 71st percentile. ETH has underperformed with a 30-day return of -8.1% (18th percentile). BTC dominance is elevated at 54.3% (76th percentile), consistent with rotation out of alts in risk-off episodes.\", \"key_signals\": [\"BTC 30d return -3.2% (22nd pct, below median)\", \"ETH 30d return -8.1% (18th pct, underperforming BTC)\", \"Vol 42.1% annualised (71st pct, elevated)\"], \"data_source\": \"verdict_table\"}"
+  },
+  "derivatives": {
+    "raw_text": "{\"section\": \"derivatives\", \"as_of\": \"2026-06-12\", \"headline\": \"Funding near zero at 0.0041% and basis at 8.7% APR; OI at 62nd percentile with limited liquidation activity.\", \"body\": \"The consolidation regime shows a balanced derivatives complex. Funding is 0.0041% per 8-hour window (45th percentile), consistent with a market neither crowded long nor short. Basis APR of 8.7% (68th percentile) is healthy and comfortably above the risk-free rate. Open interest of 18.4bn USD sits at the 62nd percentile of trailing 90-day history. Liquidations over the past 24 hours totalled 124.3mn USD (31st percentile), a low reading; long positions were 61% of the liquidated notional.\", \"key_signals\": [\"Funding 0.0041% 8h (neutral, 45th pct)\", \"Basis 8.7% APR (healthy, 68th pct)\", \"OI 18.4bn USD (62nd pct, above median)\"], \"data_source\": \"verdict_table\"}"
+  },
+  "flows": {
+    "raw_text": "{\"section\": \"flows\", \"as_of\": \"2026-06-12\", \"headline\": \"Spot ETF complex shows a 312.4mn USD 7-day outflow; cumulative holdings at 17.2bn USD remain positive.\", \"body\": \"In the consolidation regime, ETF flows turned negative over the past seven days at -312.4mn USD (28th percentile of trailing 90-day window). Cumulative net inflows remain positive at 17.2bn USD (72nd percentile), meaning the outflow represents a pause rather than a structural reversal at this stage. Stablecoin supply stands at 163.7bn USD (81st percentile), an elevated reading that represents dry powder available for re-deployment.\", \"key_signals\": [\"7d ETF outflow -312.4mn USD (28th pct)\", \"Cumulative ETF 17.2bn USD (72nd pct, positive)\", \"Stablecoin supply 163.7bn (81st pct, elevated)\"], \"data_source\": \"verdict_table\"}"
+  },
+  "valuation": {
+    "raw_text": "{\"section\": \"valuation\", \"as_of\": \"2026-06-12\", \"headline\": \"MVRV z-score at 1.8 and NUPL at 0.31 signal the belief zone: unrealised profits present but not euphoric.\", \"body\": \"On-chain valuation signals place the market in the consolidation regime's neutral-to-belief zone. MVRV z-score of 1.8 (52nd percentile) is in the neutral range, with historical extremes above 7 marking prior cycle tops and values below 0 flagging deep value. NUPL of 0.31 (58th percentile) sits in the belief zone (0.25-0.50), indicating the average coin in circulation carries a modest unrealised gain. Neither metric signals immediate distributional risk at current levels.\", \"key_signals\": [\"MVRV z-score 1.8 (52nd pct, neutral zone)\", \"NUPL 0.31 (58th pct, belief zone)\", \"No top-risk signal from on-chain at current levels\"], \"data_source\": \"verdict_table\"}"
+  }
+}
