@@ -1,6 +1,6 @@
-# The Crypto-Quant and ML Course
+# The Crypto-Quant and ML Handbook
 
-A free, open-source course in quantitative research and machine learning for markets: the skills I have found genuinely helpful, arranged so anyone can learn the whole field from raw data to a live, monitored strategy.
+A free, open-source set of notes on quantitative research and machine learning for markets: the skills I have found genuinely helpful, arranged so anyone can learn the whole field from raw data to a live, monitored strategy.
 
 Every lesson is an executable notebook that explains the **why** before the **how**: it opens with a plain everyday analogy, demonstrates the idea on synthetic data you can see through, then applies it to **real, free data** across three asset classes -- crypto, stocks and equities, and economics and macro -- and tells you what good, bad and borderline results look like. Everything runs keyless on free public sources. Teaching comes first; this is meant to be a genuinely useful public resource.
 

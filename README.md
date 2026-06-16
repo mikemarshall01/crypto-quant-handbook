@@ -1,6 +1,6 @@
-# The Crypto-Quant and ML Course
+# The Crypto-Quant and ML Handbook
 
-**From tick to thesis.** A free, open-source course in quantitative research and machine
+**From tick to thesis.** A free, open-source set of notes on quantitative research and machine
 learning for markets: the skills I have found genuinely helpful, arranged so anyone who can
 write Python can learn the whole field, from raw data to a live, monitored strategy.
 
@@ -11,10 +11,21 @@ an honest read of what good, bad and borderline results look like. Everything ru
 on free public sources. Teaching comes first; this is meant to be a genuinely useful public
 resource, not a showcase.
 
-> **The whole course is built, executed and committed.** Every notebook is committed *already
+> **The whole handbook is built, executed and committed.** Every notebook is committed *already
 > run*, so its charts and outputs render inline on GitHub with nothing to install. This
 > repository is the **breadth track** (the end-to-end arc); alongside it sit standalone
 > **deep-dive guides** and a **capstone strategy track**, listed below.
+
+## About
+
+These notebooks began as my own notes while I taught myself quantitative research and
+machine learning for markets, from raw data through to a monitored strategy. I have tidied
+and organised them and put them online freely, in the hope that they are useful to others
+working through the same concepts. The emphasis is on explaining the ideas clearly, on free
+and public data. This is educational and illustrative work rather than production code or
+formal research, and any figures are there to illustrate the method rather than to report
+results. It is freely available under the MIT licence. Feedback and corrections are welcome.
+Provided as is, for educational use, with no warranty.
 
 ---
 
@@ -181,7 +192,7 @@ vendors; and any employer methodology.
 
 ## Caveats
 
-This is an **educational** course, not investment advice and not a production trading system.
+This is an **educational** resource, not investment advice and not a production trading system.
 Each notebook states explicitly where a simplified version ends and the fuller treatment in a
 later module or deep-dive guide begins. Assets here are datasets, not recommendations.
 
