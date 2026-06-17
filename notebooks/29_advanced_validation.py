@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 29: Advanced validation and the overfitting firewall
 #
 # **A backtest is a confession extracted under torture: question the data long enough and it will tell you whatever you want to hear.** Module 19 built the honest backtest: point-in-time data, the position state machine, walk-forward folds, a cost sweep, and a first look at the deflated Sharpe ratio. This module is the firewall that sits behind it. It answers the question Module 19 left open: given that I tried more than one thing, how much of my best result is skill, and how much is the luckiest ticket in a lottery I ran without admitting it?

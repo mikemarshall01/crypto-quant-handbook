@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 13: Clustering and sequence methods
 #
 # **The question this module answers: who behaves like whom, and does that grouping actually mean anything?** You may want to know which assets share a volatility regime, which wallets belong to the same coordinated actor, or which trading-day shapes repeat across history. In each case you need a way to measure similarity without knowing the answer in advance. Clustering is that way.
@@ -151,7 +153,7 @@ axes[0].scatter(centres[:, 0], centres[:, 1], marker="X", s=200,
                 color=PALETTE["red"], zorder=6, label="Centroid", edgecolors="white", linewidths=0.8)
 axes[0].set_xlim(xlim); axes[0].set_ylim(ylim)
 axes[0].legend(fontsize=9)
-panel(axes[0], "Voronoi regions — each colour = nearest-centroid zone")
+panel(axes[0], "Voronoi regions -- each colour = nearest-centroid zone")
 
 # Right: same blobs without region fill (standard scatter)
 for k, c in enumerate(colours):
@@ -163,7 +165,7 @@ axes[1].scatter(centres[:, 0], centres[:, 1], marker="X", s=200,
 axes[1].legend(fontsize=9)
 panel(axes[1], "K-means cluster assignments (synthetic blobs)")
 
-fig.suptitle("K-means on synthetic blobs — Voronoi view (illustrative)",
+fig.suptitle("K-means on synthetic blobs -- Voronoi view (illustrative)",
              x=0.01, ha="left", fontsize=13, fontweight="bold")
 save(fig, "13_kmeans_voronoi.png")
 plt.show()
@@ -1268,7 +1270,7 @@ for node in top3_steth + sorted(deg_dict_steth, key=deg_dict_steth.get, reverse=
 #
 # **What to look for.** A Q above 0.3 (as we see here) signals genuine community structure: more within-community edges than expected by chance. In a forensic context, a tight community of 3-10 wallets with high internal edge density and very few external connections is the primary Sybil signal. A community dominated by a single high-degree hub (one node connected to everything) is more likely a protocol contract routing funds than a coordinated actor cluster. The degree distribution plot tells these apart: a pure hub-and-spoke shows one outlier node far above the rest; a coordinated cluster shows a group of nodes all at similar moderate degree.
 #
-# **How this fits the course.** Module 8 (DeFi analytics) used the same stETH transfer data to study liquidity flows. Here we apply graph topology to a different question: not “how much is moving?” but “who is transacting with whom, and does that structure reveal clusters?” Graph community detection (Section 5) plus wallet feature clustering (Section 6) is the standard two-stage approach in on-chain analytics: graph methods find the structure; feature clustering labels the entities within each structural community.
+# **How this fits the handbook.** Module 8 (DeFi analytics) used the same stETH transfer data to study liquidity flows. Here we apply graph topology to a different question: not “how much is moving?” but “who is transacting with whom, and does that structure reveal clusters?” Graph community detection (Section 5) plus wallet feature clustering (Section 6) is the standard two-stage approach in on-chain analytics: graph methods find the structure; feature clustering labels the entities within each structural community.
 #
 # ---
 #
@@ -1823,7 +1825,7 @@ plt.show()
 #
 # A signal-to-noise ratio (mean / std) above 0.15 per cluster is broadly usable for position-sizing decisions (though not on its own). A cluster with a large negative median forward return is a “reduce risk” signal; a cluster with a large positive median is an “increase exposure” signal. The useful quantity is the difference across clusters, not the absolute level of any single cluster's return.
 #
-# **How this fits the course.** Module 12 (regime detection) covers HMM-based regimes. The K-means market states here are a simpler, non-probabilistic alternative. A position-sizing rule from Module 28 (Kelly criterion) can be conditioned on these cluster labels: scale down the Kelly fraction in the High-vol / Down cluster, scale up in the Low-vol / Up cluster. The frozen-model approach in Section 8 shows how to assign cluster labels without look-ahead bias.
+# **How this fits the handbook.** Module 12 (regime detection) covers HMM-based regimes. The K-means market states here are a simpler, non-probabilistic alternative. A position-sizing rule from Module 28 (Kelly criterion) can be conditioned on these cluster labels: scale down the Kelly fraction in the High-vol / Down cluster, scale up in the Low-vol / Up cluster. The frozen-model approach in Section 8 shows how to assign cluster labels without look-ahead bias.
 #
 # **Key takeaway.** The boxplots show which features define each cluster; the forward-return table shows whether those features predict anything. Use both before naming a cluster.
 #

@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 15: Regime detection (statistical)
 #
 # **Five classifiers, one series, one honest verdict.** Markets do not behave the same way every day. A trend-following strategy built on 2020-2021 data suffers badly in a sideways chop. A mean-reversion strategy built on 2018-2019 data falls apart in a persistent bull run. Regime detection is the craft of labelling *which kind of market we are currently in*. Once we have that label, every downstream calculation -- from carry sizing to liquidity scoring -- can be conditioned on it.
@@ -1304,7 +1306,7 @@ plt.show()
 # >
 # > **Key takeaway.** The forward-return distributions overlap heavily, and P(fwd5d > 0) is close to 50% in both states. So the HMM regime label has **little directional predictive content** in this window: knowing today's regime does not reliably tell you whether tomorrow's return will be positive. The label is nonetheless **highly useful for risk management** -- sizing, stop placement, and correlation assumptions should all condition on regime, even when the directional signal is absent. This is the usual practitioner finding: regimes matter more for how much risk to take than for which direction to trade.
 # >
-# > **Implications for the broader course.** Every conditional statistic in other modules -- carry viability (Module 5), liquidity scoring (Module 3), funding regime (Module 7) -- can be re-read through the same regime lens. The code pattern above (mask by HMM state, compute forward statistic) generalises directly.
+# > **Implications for the rest of the handbook.** Every conditional statistic in other modules -- carry viability (Module 5), liquidity scoring (Module 3), funding regime (Module 7) -- can be re-read through the same regime lens. The code pattern above (mask by HMM state, compute forward statistic) generalises directly.
 # >
 # > **Caveat.** These forward-return statistics use in-sample HMM labels, fitted on the full 2021-2026 window. In practice you would only know today's regime from a model fitted on past data. See Section 9 for the point-in-time discipline.
 #

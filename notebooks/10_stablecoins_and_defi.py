@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 10: Stablecoins and DeFi
 #
 # **The capital-conditions read.** Before any leveraged crypto position opens, capital has to get into position, and stablecoins are the staging ground. Before any DeFi trade executes, liquidity has to be deployed, and TVL (total value locked), utilisation and borrow rates tell you the price of that deployment. This module reads both signals from free public data. It also tests whether the most-cited "sidelined capital" metric actually predicts anything, rather than just repeating the narrative.

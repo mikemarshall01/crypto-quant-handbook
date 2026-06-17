@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 26: Signal processing and spectral methods
 #
 # **A price series is a signal. A century of signal-processing tools was built to pull
@@ -1256,7 +1258,7 @@ print(f"Hourly dummies ({X_btc_dum.shape[1]} params): R^2 = {fit_btc_dum.rsquare
 print("Both capture roughly the same seasonal shape. Fourier uses ~5x fewer parameters.")
 
 # %% [markdown]
-# **What this means, why it matters, and how it fits the course.** The fitted seasonal shape shows
+# **What this means, why it matters, and how it fits the handbook.** The fitted seasonal shape shows
 # something concrete: BTC trading volume is lowest in the early UTC morning hours (roughly
 # 03:00-09:00 UTC, the Asian quiet period before Europe opens), rises through the European
 # morning, and peaks in the US afternoon / European evening overlap (roughly 14:00-18:00 UTC).

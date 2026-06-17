@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 2: Data quality and sanity checks
 #
 # **Never trust a number you have not audited, including your own.** This is the single highest-leverage habit in the whole handbook, and the one most teaching material skips. A clever model fed bad data does not warn you. It produces a confident, plausible, wrong answer. A data-quality layer exists to catch bad data *before* it becomes bad research. It is the same trick a professional editor uses when reading backwards: you cannot spot what you expected to find.

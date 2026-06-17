@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 7: On-chain valuation
 #
 # **The headline on-chain metrics you see quoted everywhere: MVRV, NUPL, Puell Multiple,

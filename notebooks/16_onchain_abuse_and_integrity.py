@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 16: On-chain abuse and market integrity
 #
 # **The subject in one sentence: abuse is coordinated behaviour that free-rides on honest participants, and coordination always leaves statistical fingerprints that honest actors never produce.** By the end of this notebook you will have built a working Sybil-detection pipeline, scored it against a public ground-truth label set, and built three market-abuse screens. Each screen is first calibrated on synthetic labelled data, then pointed at real public data.
@@ -40,7 +42,7 @@
 # 10. Putting it all together: the analyst's view
 # 11. Reporting discipline: the language of a flagged-wallet list
 #
-# This module is the breadth-course companion to the `crypto-market-integrity` portfolio repo, which goes deeper on wash trading and spoofing with real order-book data. Where techniques overlap, this module explains the concept and links the detailed treatment. A **Further reading and resources** section at the end collects the canonical papers, regulations and documentation behind every technique used here.
+# This module is the breadth companion to the `crypto-market-integrity` portfolio repo, which goes deeper on wash trading and spoofing with real order-book data. Where techniques overlap, this module explains the concept and links the detailed treatment. A **Further reading and resources** section at the end collects the canonical papers, regulations and documentation behind every technique used here.
 #
 # > **Data:** a synthetic on-chain transaction fixture (committed to `data/` so the notebook runs offline), a subset of the public LayerZero eliminated-Sybil address list (GitHub, free), and Binance public klines (free, no key). **One framing rule:** every screening result on real data is a *candidate list for human review*, never a finding of abuse. Nothing here accuses any address, wallet or venue of anything.
 
@@ -248,7 +250,7 @@ wallets.groupby("is_sybil")[["median_gap_s","min_gap_s","active_days",
 
 # %%
 fig, axes = plt.subplots(1, 3, figsize=(13, 4.5))
-gtitle(fig, "Synthetic wallet dataset  (illustrative — ground truth known by construction)")
+gtitle(fig, "Synthetic wallet dataset  (illustrative -- ground truth known by construction)")
 
 colours = {0: PALETTE["blue"], 1: PALETTE["red"]}
 labels  = {0: "Honest", 1: "Sybil"}
@@ -1484,7 +1486,7 @@ ax.axhline(5, color=PALETTE["red"], ls="--", lw=1.2, label="Threshold (wick_rati
 spoof_days = btc.index[btc["spoof_proxy"]]
 for d in spoof_days:
     ax.axvline(d, color=PALETTE["amber"], alpha=0.4, lw=0.8)
-panel(ax, "Wick ratio (high-low) / |close-open|  — capped at 20")
+panel(ax, "Wick ratio (high-low) / |close-open|  -- capped at 20")
 ax.set_ylabel("Wick ratio")
 ax.legend()
 

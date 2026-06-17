@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 4: Execution and TCA
 #
 # **The whole game in one sentence: know the cost before you trade, choose the style that fits the size, and grade the result honestly afterwards.** By the end you will be able to estimate what a trade of a given size costs before placing it, choose between Market, TWAP, VWAP and Implementation Shortfall with a defensible rationale, and score a completed execution against four standard benchmarks. The toolkit is the one institutions use, applied to free public data.
@@ -246,7 +248,7 @@ print("Interpretation: sweeping 10x more size costs only ~3.2x more impact (sqrt
 #
 # > **What to look for.** Participation above 10 percent is aggressive: expect costs above 20 bps on a typical crypto major. Participation below 1 percent (a 1-hour window for a trade under roughly USD 3m on BTC) keeps impact below the spread. Depth adjustment matters whenever your notional is a multiple of the near-touch book, which at BTC spot depth is roughly USD 50-200k depending on time of day.
 #
-# > **How it fits the course.** The half-spread plus impact formula is the cost input to the backtesting engine (module 19): every simulated trade applies this model to deduct realistic execution cost from the strategy P&L. The same formula recurs in portfolio construction (module 28), where trade-size decisions balance expected alpha against the cost curve built here. Understanding the model now lets those later modules treat the cost number as a given rather than a black box.
+# > **How it fits the handbook.** The half-spread plus impact formula is the cost input to the backtesting engine (module 19): every simulated trade applies this model to deduct realistic execution cost from the strategy P&L. The same formula recurs in portfolio construction (module 28), where trade-size decisions balance expected alpha against the cost curve built here. Understanding the model now lets those later modules treat the cost number as a given rather than a black box.
 #
 
 # %% [markdown]
@@ -443,7 +445,7 @@ print(f"R² = {r_r**2:.4f}  (low is expected: 1-minute noise dominates)")
 #
 # > **What to look for.** A stable BTC lambda of 0.5-2 bps per USD 1m signals a healthy, liquid regime. Lambda above 5 bps per USD 1m is stressed conditions. Below 0.2 is an unusually deep book (often the late US session on low-volume days, or after a macro flush when the book has rebuilt but participation is low).
 #
-# > **How it fits the course.** The lambda estimated here returns in module 11 (alpha-decay analysis). There, the rate at which your signal loses edge is compared against the lambda-derived impact cost to find the optimal holding period. A signal that decays slower than the impact cost of unwinding is worth running patiently; one that decays faster must be traded urgently regardless of cost. That comparison is only possible because we have a calibrated, regime-aware lambda from this module.
+# > **How it fits the handbook.** The lambda estimated here returns in module 11 (alpha-decay analysis). There, the rate at which your signal loses edge is compared against the lambda-derived impact cost to find the optimal holding period. A signal that decays slower than the impact cost of unwinding is worth running patiently; one that decays faster must be traded urgently regardless of cost. That comparison is only possible because we have a calibrated, regime-aware lambda from this module.
 #
 
 # %% [markdown]
@@ -1116,7 +1118,7 @@ print(f"  Avg fill (sim):  {avg_fill_sim:,.2f}")
 #
 # > **What to look for.** On a liquid BTC execution over a few hours, delay cost above 5 bps for a single-hour delay signals an adverse drift regime, not poor execution. Market impact above your pre-trade estimate is the actionable signal: it means the lambda you used was stale or the book was thinner than modelled. Timing cost varying substantially day to day is normal; market impact varying substantially is the early-warning signal for a regime change in book depth.
 #
-# > **How it fits the course.** The IS decomposition is the precursor to the alpha-decay analysis in module 11. There you will plot signal alpha as a function of holding time; the timing-cost component isolated here is exactly the exogenous drift that erodes that alpha between decision and completion. Separating it from the impact component now lets module 11 attribute P&L loss correctly: timing cost is a signal problem, impact cost is an execution problem.
+# > **How it fits the handbook.** The IS decomposition is the precursor to the alpha-decay analysis in module 11. There you will plot signal alpha as a function of holding time; the timing-cost component isolated here is exactly the exogenous drift that erodes that alpha between decision and completion. Separating it from the impact component now lets module 11 attribute P&L loss correctly: timing cost is a signal problem, impact cost is an execution problem.
 #
 
 # %% [markdown]
@@ -1283,7 +1285,7 @@ print("  These weights are defensible but not uniquely correct; document your ow
 #
 # > Crypto markets lack the structural liquidity floors that equity markets get from designated market-makers: the BTC order book can thin by a factor of 5-10x within hours around macro news or a large-notional liquidation event, making a cost model calibrated on "normal" conditions acutely wrong exactly when it is most relied upon. The COI and MSI compress this multidimensional risk into two actionable numbers -- one for opportunity (should I trade now?) and one for model validity (can I trust the cost estimate?). A falling MSI should automatically widen the cost estimate's confidence interval, and if MSI drops below 0.4 it should force a lambda recalibration before any further block trades are routed.
 #
-# > **How it fits the course.** The MSI built here feeds the risk-regime detection work in module 14 (market regime classification): a persistently low MSI is one of the early signals of a shift from "normal" to "stressed" liquidity. Module 14 uses spread stationarity tests -- the same ADF component used in the MSI -- as one of its regime-classification inputs.
+# > **How it fits the handbook.** The MSI built here feeds the risk-regime detection work in module 14 (market regime classification): a persistently low MSI is one of the early signals of a shift from "normal" to "stressed" liquidity. Module 14 uses spread stationarity tests -- the same ADF component used in the MSI -- as one of its regime-classification inputs.
 #
 
 # %% [markdown]

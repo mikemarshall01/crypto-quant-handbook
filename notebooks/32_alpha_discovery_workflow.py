@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 32: The Alpha Discovery Workflow
 #
 # **Most of quant research is not modelling. It is deciding what to test, writing the

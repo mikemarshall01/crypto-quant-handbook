@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 24: The Full Worked Report -- End-to-End Synthesis
 #
 # **The whole module in one sentence: every tool, gate and discipline from the previous twenty-three modules assembles into a single publication-quality research report, and this notebook is that report being built live.**
@@ -2225,8 +2227,8 @@ else:
 # - Modules 0-23 of this handbook: the sections feeding into Module 24. Each module's
 #   "Further reading" section cites the papers specific to its techniques; they are
 #   not repeated here.
-# - `verdict-gate` (Mike Marshall, 2024): the production-grade AI research layer;
+# - `verdict-gate` (Mike Marshall, 2024): the depth companion AI research layer;
 #   Module 22 is the handbook breadth version, `verdict-gate` is the depth version
 #   with full gating and golden tests.
-# - `pymc-predictive` (Mike Marshall, 2024): the production-grade Bayesian
+# - `pymc-predictive` (Mike Marshall, 2024): the depth companion Bayesian
 #   hierarchical volatility model; Module 17 is the handbook breadth version.

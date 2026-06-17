@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 34: Execution and arbitrage (deep dive)
 #
 # **The whole module in one sentence: an apparent edge is only real after you have paid the frictions of getting in, getting out, and getting your capital to where it is needed.** Module 4 taught how to cost a single trade and grade it after the fact. This module goes a layer deeper, into three places where execution and frictions decide whether a strategy lives or dies. Each section follows the same rhythm: synthetic data first (where we built the answer in), then real data, then interpretation.

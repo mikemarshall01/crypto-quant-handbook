@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 14: Anomaly detection
 #
 # **Eight detectors, one suite of injected anomalies, one honest verdict.** By the end of this module you will be able to choose and tune an anomaly detector for market data; test it on known ground truth rather than hoping it works; and say which method failed and why, instead of reporting one method's output as the truth.
@@ -173,7 +175,7 @@ ax.axhline(hi, color=PALETTE["red"], linewidth=1.2, linestyle="--", label="IQR f
 ax.axhline(lo, color=PALETTE["red"], linewidth=1.2, linestyle="--")
 ax.scatter(syn_s[iqr_flags].index, syn_s[iqr_flags].values,
            color=PALETTE["red"], s=50, zorder=5, label="flagged")
-titled(ax, "IQR outlier fence — synthetic illustrative data",
+titled(ax, "IQR outlier fence -- synthetic illustrative data",
        "Observations outside Q1−1.5·IQR or Q3+1.5·IQR are flagged")
 ax.legend()
 save(fig, "14_iqr_synthetic.png")
@@ -211,7 +213,7 @@ panel(axes[0], "BTC daily log returns with IQR far-out flags")
 axes[1].plot(btc_f["close"], color=PALETTE["ink"], linewidth=0.8)
 for dt in ret[iqr_flags_r].index:
     axes[1].axvline(dt, color=PALETTE["red"], linewidth=0.6, alpha=0.4)
-panel(axes[1], "BTC price — flagged dates overlaid")
+panel(axes[1], "BTC price -- flagged dates overlaid")
 gtitle(fig, "IQR anomaly detection on BTC daily log returns (real data)")
 save(fig, "14_iqr_real.png")
 plt.show()
@@ -269,7 +271,7 @@ axes[1].scatter(range(len(syn2)), z_mad.abs(), s=10, color=PALETTE["teal"])
 axes[1].axhline(3.5, color=PALETTE["red"], linestyle="--", label="|M|=3.5")
 panel(axes[1], "MAD z-score (robust to the outlier)")
 axes[1].legend()
-gtitle(fig, "Standard z-score vs modified z-score — synthetic illustrative data")
+gtitle(fig, "Standard z-score vs modified z-score -- synthetic illustrative data")
 save(fig, "14_zscore_comparison.png")
 plt.show()
 
@@ -305,9 +307,9 @@ axes[1].axhline(madz_thresh, color=PALETTE["red"], linestyle="--",
 axes[1].fill_between(madz_vol.index, madz_thresh,
                      madz_vol.abs().clip(lower=madz_thresh),
                      color=PALETTE["red"], alpha=0.25)
-panel(axes[1], "|MAD z-score| — volume")
+panel(axes[1], "|MAD z-score| -- volume")
 axes[1].legend()
-gtitle(fig, "MAD z-score anomaly detection — BTC daily volume (real data)")
+gtitle(fig, "MAD z-score anomaly detection -- BTC daily volume (real data)")
 save(fig, "14_madz_volume.png")
 plt.show()
 print(f"\nFlagged {flagged_v.sum()} days with |M|>{madz_thresh}")
@@ -377,7 +379,7 @@ axes[2].plot(sz, color=PALETTE["amber"], linewidth=0.7)
 axes[2].axhline(3, color=PALETTE["red"], linewidth=0.8, linestyle="--")
 axes[2].axhline(-3, color=PALETTE["red"], linewidth=0.8, linestyle="--")
 panel(axes[2], "Seasonal z-score (monthly group baseline)")
-gtitle(fig, "Rolling vs seasonal z-scores — BTC log(volume)")
+gtitle(fig, "Rolling vs seasonal z-scores -- BTC log(volume)")
 save(fig, "14_seasonal_zscore.png")
 plt.show()
 print(f"Rolling z flags  (|z|>3): {(rz.abs()>3).sum()} days")
@@ -397,7 +399,7 @@ print(f"Seasonal z flags (|z|>3): {(sz.abs()>3).sum()} days")
 # > single day exceeded three within-group standard deviations -- a demanding bar on a
 # > volatile series. Two remedies: (a) tighten the grouping to week-of-year (52 buckets
 # > rather than 12), which reduces within-group variance; or (b) lower the threshold to
-# > |z|>2 for volume series. For this course we keep the monthly grouping to show
+# > |z|>2 for volume series. Here we keep the monthly grouping to show
 # > the pitfall; in practice the week-of-year grouping is preferred for daily volume.
 # >
 # > **Key takeaway.** Always ask what "normal" means for the specific time slot before
@@ -445,7 +447,7 @@ ax.scatter(Xsyn[~noise, 0], Xsyn[~noise, 1],
            s=20, label="cluster member")
 ax.scatter(Xsyn[noise, 0], Xsyn[noise, 1],
            color=PALETTE["red"], s=60, marker="x", zorder=5, label="noise (anomaly)")
-titled(ax, "DBSCAN noise labelling — synthetic illustrative data",
+titled(ax, "DBSCAN noise labelling -- synthetic illustrative data",
        "Noise points (×) are the isolated observations with too few neighbours")
 ax.legend()
 save(fig, "14_dbscan_synthetic.png")
@@ -553,7 +555,7 @@ panel(axes[1], "Neighbourhood rings: why large-ring points score high")
 axes[1].set_xlabel("feature 1"); axes[1].legend(fontsize=9)
 axes[1].set_aspect("equal")
 
-gtitle(fig, "LOF concept: density ratio visualised — synthetic illustrative data")
+gtitle(fig, "LOF concept: density ratio visualised -- synthetic illustrative data")
 save(fig, "14_lof_concept.png")
 plt.show()
 print("Here is what you should see:")
@@ -583,7 +585,7 @@ lof = LocalOutlierFactor(n_neighbors=20, contamination=0.02)
 lof_labels = lof.fit_predict(Xs)           # -1 = anomaly
 lof_scores  = -lof.negative_outlier_factor_
 
-# DBSCAN — eps chosen by rough 10-NN elbow heuristic
+# DBSCAN -- eps chosen by rough 10-NN elbow heuristic
 from sklearn.neighbors import NearestNeighbors
 nn = NearestNeighbors(n_neighbors=10).fit(Xs)
 dists, _ = nn.kneighbors(Xs)
@@ -619,7 +621,7 @@ axes[1].scatter(X2["lvol"][db_flag],  X2["ret"][db_flag],
 panel(axes[1], f"DBSCAN (eps=0.6, min=10): {db_flag.sum()} flagged")
 axes[1].set_xlabel("log(volume)"); axes[1].set_ylabel("log return")
 axes[1].legend(fontsize=9)
-gtitle(fig, "Density-based anomaly flags — BTC (log return vs log volume)")
+gtitle(fig, "Density-based anomaly flags -- BTC (log return vs log volume)")
 save(fig, "14_density_flags.png")
 plt.show()
 
@@ -714,7 +716,7 @@ panel(axes[1], "Score distribution: anomalies isolate faster (higher score)")
 axes[1].set_xlabel("anomaly score"); axes[1].set_ylabel("density")
 axes[1].legend(fontsize=9)
 
-gtitle(fig, "Isolation Forest: why short paths mean anomalous — synthetic illustrative")
+gtitle(fig, "Isolation Forest: why short paths mean anomalous -- synthetic illustrative")
 save(fig, "14_isoforest_concept.png")
 plt.show()
 print("Here is what you should see:")
@@ -743,14 +745,14 @@ axes[0].scatter(Xsyn_if[~pred_flag, 0], Xsyn_if[~pred_flag, 1],
                 color=PALETTE["blue"], s=10, alpha=0.5)
 axes[0].scatter(Xsyn_if[pred_flag, 0],  Xsyn_if[pred_flag, 1],
                 color=PALETTE["red"], s=40, label="isolated")
-panel(axes[0], "Isolation Forest flags — synthetic")
+panel(axes[0], "Isolation Forest flags -- synthetic")
 axes[0].legend()
 axes[1].hist(scores_syn[y_true_syn == 0], bins=30, color=PALETTE["blue"], alpha=0.6, label="normal")
 axes[1].hist(scores_syn[y_true_syn == 1], bins=8,  color=PALETTE["red"],  alpha=0.8, label="injected")
 panel(axes[1], "Score distribution by class")
 axes[1].set_xlabel("anomaly score (higher = more anomalous)")
 axes[1].legend()
-gtitle(fig, "Isolation Forest — synthetic illustrative data")
+gtitle(fig, "Isolation Forest -- synthetic illustrative data")
 save(fig, "14_isoforest_synthetic.png")
 plt.show()
 
@@ -779,14 +781,14 @@ fig, axes = plt.subplots(2, 1, figsize=(12, 7), sharex=True, layout="constrained
 axes[0].plot(btc_f["close"], color=PALETTE["ink"], linewidth=0.6)
 for dt in btc_feat.index[iso_flag]:
     axes[0].axvline(dt, color=PALETTE["red"], linewidth=0.5, alpha=0.35)
-panel(axes[0], "BTC price — isolation forest flags (verticals)")
+panel(axes[0], "BTC price -- isolation forest flags (verticals)")
 sc = pd.Series(iso_scores, index=btc_feat.index)
 axes[1].plot(sc, color=PALETTE["blue"], linewidth=0.6)
 thresh = sc[iso_flag].min()
 axes[1].axhline(thresh, color=PALETTE["red"], linestyle="--", alpha=0.7, label="decision threshold")
 panel(axes[1], "Anomaly score (higher = more anomalous)")
 axes[1].legend()
-gtitle(fig, "Isolation Forest — BTC real data (log return, log vol, RV-7)")
+gtitle(fig, "Isolation Forest -- BTC real data (log return, log vol, RV-7)")
 save(fig, "14_isoforest_real.png")
 plt.show()
 print(f"Isolation Forest flagged {iso_flag.sum()} days ({100*iso_flag.mean():.1f}%)")
@@ -902,7 +904,7 @@ for i, (flag, label, col) in enumerate([
     panel(axes[i], f"{label}: {flag.sum()} flagged")
     axes[i].set_xlabel("log(volume)"); axes[i].set_ylabel("log return")
     axes[i].legend(fontsize=9)
-gtitle(fig, "Isolation Forest vs One-class SVM flags — BTC real data")
+gtitle(fig, "Isolation Forest vs One-class SVM flags -- BTC real data")
 save(fig, "14_isoforest_vs_svm.png")
 plt.show()
 
@@ -981,7 +983,7 @@ axes[1].hist(ae_errors[300:], bins=8,  color=PALETTE["red"],  alpha=0.8, label="
 axes[1].axvline(thresh_ae, color=PALETTE["amber"], linestyle="--")
 panel(axes[1], "Error distribution: normal vs injected")
 axes[1].set_xlabel("reconstruction MSE"); axes[1].legend()
-gtitle(fig, "Autoencoder reconstruction error — synthetic illustrative data")
+gtitle(fig, "Autoencoder reconstruction error -- synthetic illustrative data")
 save(fig, "14_autoencoder_synthetic.png")
 plt.show()
 print("Here is what you should see: the injected anomaly points (red) have much higher")
@@ -1017,13 +1019,13 @@ fig, axes = plt.subplots(2, 1, figsize=(12, 7), sharex=True, layout="constrained
 axes[0].plot(btc_f["close"], color=PALETTE["ink"], linewidth=0.6)
 for dt in ae_real_err.index[ae_flag_r]:
     axes[0].axvline(dt, color=PALETTE["red"], linewidth=0.4, alpha=0.3)
-panel(axes[0], "BTC price — autoencoder flags (verticals)")
+panel(axes[0], "BTC price -- autoencoder flags (verticals)")
 axes[1].plot(ae_real_err, color=PALETTE["teal"], linewidth=0.7)
 axes[1].axhline(ae_thresh, color=PALETTE["red"], linestyle="--",
                 label=f"p97 threshold ({ae_thresh:.4f})")
 panel(axes[1], "Autoencoder reconstruction MSE")
 axes[1].legend()
-gtitle(fig, "Autoencoder reconstruction error — BTC real data")
+gtitle(fig, "Autoencoder reconstruction error -- BTC real data")
 save(fig, "14_autoencoder_real.png")
 plt.show()
 top5_ae = ae_real_err.nlargest(5)
@@ -1096,7 +1098,7 @@ axes[1].axhline(full_thresh, color=PALETTE["blue"], linewidth=1.2, linestyle="--
 axes[1].scatter(full_scores[full_flag_oos].index, full_scores[full_flag_oos].values,
                 color=PALETTE["amber"], s=20, zorder=5)
 panel(axes[1], f"Full-series fit (leaky): {full_flag_oos.sum()} flags on OOS data")
-gtitle(fig, "Look-ahead leakage in anomaly detection — PIT vs full-series fit")
+gtitle(fig, "Look-ahead leakage in anomaly detection -- PIT vs full-series fit")
 save(fig, "14_leakage_pit.png")
 plt.show()
 
@@ -1254,7 +1256,7 @@ plt.show()
 # | 9 May 2022 | LUNA/UST depeg begins | Seasonal z, IsoFor | Volume spike on BTC/ETH driven by contagion selling. The seasonal z-score fires because May volumes were historically moderate; the rolling z misses it because the trailing 90 days were already elevated. Implication: seasonal context matters. |
 # | 8--10 Nov 2022 | FTX collapse | All detectors | The largest co-anomaly in the dataset: BTC, ETH, and most altcoins flag simultaneously. A single-asset detector would miss the systemic nature; the cross-asset co-anomaly score makes it visible as a systemic event rather than an idiosyncratic glitch. This connects directly to Module 16 (market integrity). |
 #
-# **Why this matters for the broader course.**
+# **Why this matters for the rest of the handbook.**
 # Module 2 taught you to treat extreme observations as suspects, not facts. This module shows the formal apparatus for identifying those suspects efficiently. Module 16 returns to these same flags -- the FTX collapse dates -- and asks whether the anomaly was a market event or a feed failure. The ensemble score and the cross-asset co-anomaly are the diagnostics that separate the two: a genuine market dislocation should show up in both BTC and ETH, whereas a corrupted feed is more likely to appear in one asset at a time.
 
 # %%
@@ -1265,7 +1267,7 @@ axes[0].axhline(scores_all["ensemble"].quantile(0.97), color=PALETTE["red"],
 axes[0].scatter(scores_all.index[ensemble_flag],
                 scores_all["ensemble"][ensemble_flag],
                 color=PALETTE["red"], s=18, zorder=5)
-panel(axes[0], f"Score average ensemble — {ensemble_flag.sum()} flagged")
+panel(axes[0], f"Score average ensemble -- {ensemble_flag.sum()} flagged")
 axes[0].legend()
 axes[1].plot(scores_all["rank_agg"], color=PALETTE["teal"], linewidth=0.7)
 axes[1].axhline(scores_all["rank_agg"].quantile(0.97), color=PALETTE["red"], linestyle="--")
@@ -1273,9 +1275,9 @@ panel(axes[1], "Rank aggregation ensemble")
 axes[2].bar(scores_all.index, scores_all["votes"], color=PALETTE["amber"],
             width=1.5, linewidth=0)
 axes[2].axhline(3, color=PALETTE["red"], linestyle="--", label="vote threshold = 3")
-panel(axes[2], f"Vote count (6 detectors) — {vote_flag.sum()} with 3+ votes")
+panel(axes[2], f"Vote count (6 detectors) -- {vote_flag.sum()} with 3+ votes")
 axes[2].legend()
-gtitle(fig, "Ensemble anomaly scoring — three combination methods")
+gtitle(fig, "Ensemble anomaly scoring -- three combination methods")
 save(fig, "14_ensemble_scores.png")
 plt.show()
 
@@ -1809,7 +1811,7 @@ for _cp in _cps[1:]:
     axes[1].axvline(_cp, color=PALETTE["red"], linewidth=1.5, linestyle="--", alpha=0.8)
 panel(axes[1], "MAD z-score: fails to flag the window (no single point is extreme)")
 axes[1].legend(fontsize=9)
-gtitle(fig, "Collective anomaly: PELT changepoints (red) vs MAD z-score miss — synthetic")
+gtitle(fig, "Collective anomaly: PELT changepoints (red) vs MAD z-score miss -- synthetic")
 save(fig, "14_collective_pelt.png")
 plt.show()
 

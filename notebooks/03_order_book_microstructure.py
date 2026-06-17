@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 3: Order-book microstructure
 #
 # **The order book is the market's balance sheet of intentions, and microstructure is the

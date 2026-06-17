@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 23: Report assembly and research communication
 #
 # **Communication is the last mile of the analysis, not the packaging around it.**
@@ -790,7 +792,7 @@ for sec in MASTER_OUTLINE["sections"]:
 # > **Key takeaway 23.1 (continued).** The master outline is the backbone; the
 # > registry is the skeleton. Neither is optional. Together they make the report
 # > editable by someone who did not write it, which is the definition of a
-# > production-grade research process.
+# > disciplined research process.
 
 # %% [markdown]
 # ## 2. The institutional grammar: how research earns trust

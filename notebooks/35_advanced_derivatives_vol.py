@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 35: Advanced derivatives and volatility
 #
 # **This module is about the price of uncertainty itself, and how to trade it.** Module 6
@@ -1969,7 +1971,7 @@ print(f"At 50% vol-of-vol the variance swap's fair vol exceeds the vol swap's by
 #
 # **Gatheral, J. and Jacquier, A.** (2014). "Arbitrage-Free SVI Volatility Surfaces."
 # *Quantitative Finance*, 14(1), 59-71. arXiv:1204.0646. The SSVI parametrisation with
-# guaranteed no-arbitrage; the production-grade version of the slice-wise fit shown here.
+# guaranteed no-arbitrage; the no-arbitrage version of the slice-wise fit shown here.
 #
 # **Gatheral, J.** (2006). *The Volatility Surface: A Practitioner's Guide*. Wiley
 # Finance. The standard reference for surface fitting, the density-positivity (butterfly)

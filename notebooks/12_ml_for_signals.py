@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 12: Machine learning for market signals
 #
 # **The supervised-ML module, built around the leakage-aware pipeline discipline that separates financial ML from Kaggle.** Winning a Kaggle competition and building a deployable market signal are different jobs. Treat them as the same and you get a backtest that flatters and a live strategy that does not. This module closes that gap. We work through a complete supervised ML workflow on real crypto data, with leakage controls at every step: engineering features that respect time, labelling targets defensibly, selecting and tuning models honestly, and interpreting the result rather than worshipping it.

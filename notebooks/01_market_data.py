@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 1: Market data, returns and realised volatility
 #
 # **The toolkit every later module assumes.** Before you can do anything clever with market data, you need the basics done *correctly*: what a price bar contains, how to turn prices into returns, why log returns are the natural unit, how fat the tails of real returns are, how to measure volatility honestly, and how rolling statistics turn one number into a story over time.

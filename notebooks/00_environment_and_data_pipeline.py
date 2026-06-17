@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 0: Environment, ingestion and a mini medallion pipeline
 #
 # **The unglamorous module that makes everything else honest.** Most teaching material hand-waves data acquisition: "assume you have a clean DataFrame of prices". Real research never starts there. It starts with a raw, free, public endpoint and the discipline to turn it into something you can trust and re-run. This module builds that discipline from scratch. It finishes with the single most important idea in quantitative research: point-in-time data, and the look-ahead bias that creeps in when you ignore it.
@@ -38,7 +40,7 @@
 #
 # (A **Further reading and resources** section at the end collects the canonical papers, books and documentation behind every technique used here.)
 #
-# > **Data:** Binance public daily klines (free, no key, history back to 2017).
+# > **Data:** Binance public daily klines (free, no key; multi-year daily history).
 # > Nothing here is investment advice. It is an educational walkthrough of how a real data
 # > pipeline is built.
 

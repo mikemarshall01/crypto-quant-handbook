@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 20: Event studies and crash forensics
 #
 # **This module is about measuring what actually happened around a known shock, and writing a post-mortem a sceptical reader cannot dismiss.** By the end you will be able to run a clean event study on any scheduled macro release, build a multi-panel cascade timeline for any crash in the public record, and write a forensic conclusion that names what it would take to overturn it.

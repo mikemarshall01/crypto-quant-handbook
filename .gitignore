@@ -6,7 +6,7 @@ __pycache__/
 # secrets
 .env
 
-# cached market data (re-fetched on first run; never committed)
+# data/ caches are ignored by the globs below; the small example + medallion fixtures are force-added (committed on purpose) so the notebooks run offline
 
 data/**/*.parquet
 
@@ -23,6 +23,10 @@ data/34_pipeline/
 # committed on purpose: assets/*.png (so charts render in the README without running),
 # and the executed notebooks/*.ipynb (so GitHub shows the output inline).
 
-# local theory library — not for GitHub
+# local theory library -- not for GitHub
 docs/
 BUILD-RESUME.md
+
+# one-off prep/editing scripts, never published
+notebooks/_*.py
+notebooks/edit_*.py

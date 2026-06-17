@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 11: Statistics and signals
 #
 # **The methods module: everything earlier modules used informally, set out properly.** Modules 2 through 10 leaned on statistical ideas throughout, often with the caveat "we will formalise this later". This is later. It builds a defensible toolkit for questions about how financial time series relate: are two series tied together, how strongly, how stably, does one lead the other, and does a signal carry real information or only look like it does?

@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 5: Derivatives -- funding, basis, term structure, carry, OI, liquidations
 #
 # **The whole leverage complex in one notebook.** By the end you will be able to read four things off live market data: who is positioned how in crypto perpetuals and dated futures; what carry trade is on offer relative to a risk-free hurdle; where forced flows (liquidations) are likely to concentrate; and how to combine these into a single scored carry-viability verdict. That is the read an institutional derivatives desk produces every Monday morning.

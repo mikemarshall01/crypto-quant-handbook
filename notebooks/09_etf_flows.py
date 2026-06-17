@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 9: ETF flows and cost basis
 #
 # **What a daily flow table tells you, and what it does not.** The US spot
@@ -45,7 +47,7 @@
 # 12. Point-in-time discipline: where look-ahead hides in flow analysis
 #
 # A **Further reading and resources** section and a **How this module connects to the
-# rest of the course** section appear at the end.
+# rest of the handbook** section appear at the end.
 #
 # > **Data:** ETF flow fixture Parquet committed under `data/09_etf_flows_fixture.parquet`
 # > (synthesised from the public Farside Investors table structure; every number is
@@ -1987,7 +1989,7 @@ save(fig, "09_lookahead_bias.png"); plt.show()
 #
 
 # %% [markdown]
-# ## How this module connects to the rest of the course
+# ## How this module connects to the rest of the handbook
 #
 # The outputs built here are inputs to later modules:
 #

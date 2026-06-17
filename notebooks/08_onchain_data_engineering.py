@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 8: On-chain data engineering
 #
 # **This is the territory most published material never covers: not reading vendor
@@ -2383,7 +2385,7 @@ print("No fabricated values.")
 #   other". Blog post; widely cited. Search by author and title.
 #
 # **Data engineering patterns**
-# - Delta Lake documentation: https://docs.delta.io/. The production-grade version
+# - Delta Lake documentation: https://docs.delta.io/. The production version
 #   of the medallion pattern used at laptop scale in this module. Covers MERGE,
 #   partition management and concurrent-write conflict resolution.
 # - Reis, Joe, and Matt Housley (2022). *Fundamentals of Data Engineering*. O'Reilly.

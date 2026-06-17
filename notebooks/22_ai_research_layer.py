@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 22: The AI research layer
 #
 # **The module that turns metrics into prose without turning facts into hallucinations.**

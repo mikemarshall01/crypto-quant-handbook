@@ -113,8 +113,8 @@ jupyter lab notebooks/
 jupyter nbconvert --to notebook --execute --inplace notebooks/*.ipynb
 ```
 
-No API key is needed for any core module. The first run of a notebook fetches free public data
-and caches it to `data/`; every run after that is fast and works offline. The only optional key
+No API key is needed for any core module. The `data/` fixtures are committed, so a fresh clone runs offline
+with nothing to fetch; the loaders only hit the network if a cache is missing. The only optional key
 is `ANTHROPIC_API_KEY` for the LLM modules (22, plus the `eval-framework` and
 `llm-market-data-agent` guides): without it they run the keyless path against a committed,
 clearly-labelled illustrative fixture, so the notebook still executes end to end.
@@ -147,7 +147,7 @@ crypto-quant-handbook/
 │   ├── pipeline.py                  # the mini medallion pipeline (bronze/silver/gold)
 │   └── style.py                     # shared house chart style
 ├── assets/                          # rendered charts (committed, so they show on GitHub)
-├── data/                            # cached + medallion Parquet (gitignored, re-fetched on first run)
+├── data/                            # committed Parquet fixtures + medallion layers (run offline)
 ├── CURRICULUM.md                    # the full module-by-module learner path
 ├── requirements.txt
 └── .env.example
@@ -198,4 +198,4 @@ later module or deep-dive guide begins. Assets here are datasets, not recommenda
 
 ## Licence
 
-MIT for code. Documentation and prose are CC BY 4.0. See [`LICENSE`](LICENSE).
+MIT. See [`LICENSE`](LICENSE).

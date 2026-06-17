@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 27: Feature and factor research
 #
 # **A signal is cheap to invent and expensive to trust.** Anyone can write down a feature, regress it on returns, and find a positive number. The craft of feature and factor research is the discipline that stands between "I found a positive number" and "I will risk capital on this". That discipline has four parts: estimate relationships without letting noise pose as structure; score a factor honestly across the whole cross-section; know when a signal works and when it is dormant; and count how many ideas you tried before you kept one. This module tours that discipline on free data, run end-to-end offline.

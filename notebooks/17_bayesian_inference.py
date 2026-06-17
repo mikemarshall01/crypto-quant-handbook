@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 17: Bayesian Inference
 #
 # **The whole idea in one sentence:** instead of a single best-guess estimate, Bayesian inference gives you a probability distribution over every unknown. So you can say "the half-life is probably between 8 and 22 days" rather than "the half-life is 14 days" -- and mean it.
@@ -41,9 +43,9 @@
 # >
 # > **Nothing here is investment advice.** It is an educational walkthrough.
 # >
-# > **Worked-example companion:** `pymc-predictive` (production-grade version of the
+# > **Worked-example companion:** `pymc-predictive` (the depth companion version of the
 # > hierarchical volatility build with walk-forward calibration). This module is the
-# > breadth course version; see that repo for the full depth treatment.
+# > breadth version; see that repo for the full depth treatment.
 #
 
 # %%
@@ -1730,7 +1732,7 @@ plt.show()
 #
 # **Companion portfolio repo**
 #
-# - `pymc-predictive` (Mike Marshall, 2024): the production-grade version of the
+# - `pymc-predictive` (Mike Marshall, 2024): the depth companion version of the
 #   hierarchical vol model with full walk-forward calibration, PIT analysis and
-#   CRPS scoring. This module is the breadth-course version; `pymc-predictive`
+#   CRPS scoring. This module is the breadth version; `pymc-predictive`
 #   is the depth version.

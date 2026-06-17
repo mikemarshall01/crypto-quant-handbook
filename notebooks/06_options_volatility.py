@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 6: Options volatility -- the vol stack
 #
 # **The options market is a probability-printing machine.** Every price quoted on a call
@@ -1915,7 +1917,7 @@ save(fig, "06_vol_stack_dashboard.png"); plt.show()
 #
 # **Gatheral, J. and Jacquier, A.** (2014). "Arbitrage-Free SVI Volatility Surfaces."
 # *Quantitative Finance*, 14(1), 59-71. arXiv:1204.0646.
-# The no-arbitrage SVI parametrisation; the production-grade alternative to the spline
+# The no-arbitrage SVI parametrisation; the no-arbitrage alternative to the spline
 # used in this module.
 #
 # ### Variance risk premium

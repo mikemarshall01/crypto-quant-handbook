@@ -13,11 +13,13 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # Module 30: Probabilistic forecasting and monitoring
 #
 # **A point forecast tells you what; a probabilistic forecast tells you what *and how sure*; and monitoring tells you when your model has quietly stopped being right.**
 #
-# Most of this course, and most public quant writing, stops at the point forecast: "the model predicts tomorrow's return is +0.4%". That single number is almost useless on its own. It hides the only thing a risk manager actually needs: the *range* of things that could happen, and how confident the model is in its own guess. This module puts honest error bars on forecasts. It also covers the unglamorous but career-saving discipline of watching a live model decay.
+# Most of this handbook, and most public quant writing, stops at the point forecast: "the model predicts tomorrow's return is +0.4%". That single number is almost useless on its own. It hides the only thing a risk manager actually needs: the *range* of things that could happen, and how confident the model is in its own guess. This module puts honest error bars on forecasts. It also covers the unglamorous but career-saving discipline of watching a live model decay.
 #
 # Each section follows the same arc: everyday intuition, synthetic demonstration, real data, interpretation.
 #
@@ -784,7 +786,7 @@ print(f"True change at t=500; ADWIN first flagged drift at t={detect_at} "
 # %% [markdown]
 # ADWIN is silent through the calm first half, then fires shortly after the true change point at t=500, with a visible lag of a few dozen steps.
 #
-# **That lag is unavoidable and is the lesson.** A detector needs to accumulate enough post-change evidence to rule out a fluke, so it always lags the change, and your model is wrong for that whole lag. Tightening `delta` shortens the lag at the cost of more false alarms -- the same speed-versus-reliability tension as every statistical test in this course.
+# **That lag is unavoidable and is the lesson.** A detector needs to accumulate enough post-change evidence to rule out a fluke, so it always lags the change, and your model is wrong for that whole lag. Tightening `delta` shortens the lag at the cost of more false alarms -- the same speed-versus-reliability tension as every statistical test in this handbook.
 #
 
 # %% [markdown]
